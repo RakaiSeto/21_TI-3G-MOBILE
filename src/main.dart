@@ -3,13 +3,21 @@ void main() {
 		print("Nama saya adalah Rakai, sekarang berumur $i");
 	}
 
-	tesNonNullable();
+	tesNullable();
+}
+
+void tesNullable() {
+	String? nama;
+
+	print(nama);
+	nama = "Rakai";
+	print(nama);
 }
 
 void tesNonNullable() {
 	String nama;
 
-	print(nama);
+	// print(nama);
 	nama = "Rakai";
 	print(nama);
 }
