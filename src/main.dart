@@ -1,9 +1,17 @@
-void main() {
-	for (var i = 18; i > 8; i--) {
-		print("Nama saya adalah Rakai, sekarang berumur $i");
-	}
+late String namaLate;
 
-	tesNullable();
+void main() {
+	// for (var i = 18; i > 8; i--) {
+	// 	print("Nama saya adalah Rakai, sekarang berumur $i");
+	// }
+
+	// tesNullable();
+	tesLate();
+}
+
+void tesLate() {
+	namaLate = "Rakai";
+	print(namaLate);
 }
 
 void tesNullable() {
